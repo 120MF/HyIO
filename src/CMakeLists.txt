@@ -1,1 +1,1 @@
-add_subdirectory(hy)
+add_subdirectory(hyio)
