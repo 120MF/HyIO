@@ -29,7 +29,7 @@ namespace hyio
 
         void add_eventfd_poll();
 
-        io_uring m_ring;
+        io_uring m_ring{};
         int m_event_fd;
         bool m_running = false;
     };
